@@ -21,9 +21,9 @@ https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%20
 6. Brackets:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.51.53%20PM.png
 
-8. Ionic CLI, Node & NPM:
+7. Ionic CLI, Node & NPM:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%208.16.46%20PM.png
 
-9: Creately Account:
+8: Creately Account:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.08.59%20PM.png
 
