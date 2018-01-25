@@ -4,10 +4,9 @@ In the 1st Lab assignments, we were asked to install all the softwares needed fo
 
 1. GitHub desktop:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%206.48.58%20PM.png
-https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%206.24.09%20PM.png
 
 2. Gitshell:
-
+https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%206.24.09%20PM.png
 
 3. Zen Hub Plugin:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%206.20.26%20PM.png
@@ -17,16 +16,13 @@ https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%20
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.29.26%20PM.png
 
 5. Android studio:
-
+https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%208.04.42%20PM.png
 
 6. Brackets:
+https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.51.53%20PM.png
 
-
-7. Ionic CLI:
-
-
-8. Node & NPM:
-
+8. Ionic CLI, Node & NPM:
+https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%208.16.46%20PM.png
 
 9: Creately Account:
 https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.08.59%20PM.png
