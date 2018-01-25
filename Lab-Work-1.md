@@ -28,3 +28,6 @@ https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%20
 8. Node & NPM:
 
 
+9: Creately Account:
+https://github.com/SnehaMishra28/lab_demo/blob/master/Documents/Screen%20Shot%202018-01-24%20at%207.08.59%20PM.png
+
